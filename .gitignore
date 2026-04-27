@@ -1,0 +1,47 @@
+# ── Environment & Secrets ──────────────────────────────────
+.env
+*.env.*
+!.env.example
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+
+# ── Virtual Environments ───────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Generated Output Files ─────────────────────────────────
+Card_Portfolio_Insights.xlsx
+Card_Portfolio_Insights.html
+segmentation_cache.csv
+
+# ── Jupyter ───────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── OS & Editor ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Logs ──────────────────────────────────────────────────
+*.log

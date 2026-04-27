@@ -1,0 +1,36 @@
+# ── Default behavior ──────────────────────────────────────
+# Normalize line endings to LF on check-in, convert to OS
+# native on checkout (safe for Windows + macOS + Linux teams)
+* text=auto
+
+# ── Source code — always LF ───────────────────────────────
+*.py    text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.env   text eol=lf
+*.csv   text eol=lf
+*.json  text eol=lf
+*.yaml  text eol=lf
+*.yml   text eol=lf
+*.toml  text eol=lf
+*.cfg   text eol=lf
+*.ini   text eol=lf
+*.sh    text eol=lf
+
+# ── Binary files — never diff or mangle ───────────────────
+*.xlsx  binary
+*.xls   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.pdf   binary
+*.zip   binary
+*.tar   binary
+*.gz    binary
+
+# ── GitHub Linguist overrides ─────────────────────────────
+# Treat generated HTML reports as non-code so they don't
+# skew the repository language breakdown
+Card_Portfolio_Insights.html linguist-generated=true
